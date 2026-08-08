@@ -1,0 +1,13 @@
+<configs>
+	
+<!-- * * * * * * * * * Escape Menu * * * * * * * * *  -->
+	<append xpath="/xui">
+		<window_group name="serverinfowindow">
+			<window name="serverinfowindow" />
+		</window_group>
+	</append>
+<!-- * * * * * * * * * END Escape Menu * * * * * * * * *  -->
+
+
+
+</configs>
