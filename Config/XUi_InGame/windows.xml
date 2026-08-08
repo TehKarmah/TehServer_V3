@@ -72,19 +72,37 @@
     </rect>
     <rect name="tabsContents" depth="8" pos="0,-43" height="661">
 
+        <!-- RULES TAB -->
+        <rect controller="TabSelectorTab" tab_key="Rules" tab_caption_key="tehServerTabRules">
+            <grid pos="20,-50" rows="0" cell_width="996" cell_height="32"
+                  repeat_content="false" arrangement="vertical">
+                <label color="[tehGreen]" font_size="23" width="996" text="General" />
+                <label color="[white]"    font_size="23" width="996" text="In all cases, listen to Barren Realms staff." />
+                <label color="[white]"    font_size="23" width="996" text="If a situation comes up that isn't explicitly listed, reasonable effort will be made to assist the player." />
+                <label color="[white]"    font_size="23" width="996" text="PvE with Friendly Fire. Don't kill people you don't know or you will be sent to prison." />
+                <label color="[white]"    font_size="23" width="996" text="Common sense ... use it. If you're being disruptive, you will be asked to leave. This includes offensive names or language." />
+                <rect height="10" />
+                <label color="[tehGreen]" font_size="23" width="996" text="Bases" />
+                <label color="[white]"    font_size="23" width="996" text="Absolutely no base raiding. Insta-ban." />
+                <label color="[white]"    font_size="23" width="996" text="Don't build in or claim any structure you didn't make." />
+                <label color="[white]"    font_size="23" width="996" text="Do not build near/across roads, or within 0.2 km of cities." />
+                <label color="[white]"    font_size="23" width="996" text="Please do not build close to traders or public locations. This is for your benefit." />
+            </grid>
+        </rect>
+
         <!-- INFO TAB -->
-        <rect controller="TabSelectorTab" tab_key="Info" tab_caption_key="Info">
-            <texture depth="6" pos="195,-275" width="180" height="180" pivot="center" 
+        <rect controller="TabSelectorTab" tab_key="Info" tab_caption_key="tehServerTabInfo">
+            <texture depth="6" pos="195,-275" width="180" height="180" pivot="center"
                      texture="@https://barrenrealms.sirv.com/BR_Server/BR_DiscordQR.png"/>
-            <grid pos="20,-50" rows="0" cell_width="996" cell_height="32" 
+            <grid pos="20,-50" rows="0" cell_width="996" cell_height="32"
                   repeat_content="false" arrangement="vertical">
                 <label color="[white]"   font_size="23" width="996" text="Live Map | 67.170.104.43:8080/legacymap/index.html" />
-                <label color="[green]"   font_size="23" width="996" text="Social" />
+                <label color="[tehGreen]" font_size="23" width="996" text="Social" />
                 <label color="[white]"   font_size="23" width="996" text="Discord | discord.com/invite/mKd4YHY" />
                 <label color="[white]"   font_size="23" width="996" text="If you're having troubles, post in the #HELP channel. Please do not DM staff." />
                 <rect height="10" />
                 <rect height="10" />
-                <label color="[green]"   font_size="23" width="996" text="Donations" />
+                <label color="[tehGreen]" font_size="23" width="996" text="Donations" />
                 <label color="[white]"   font_size="23" width="996" text="Donations go to the server. While there is no set amount or recurring payments, your generosity is greatly appreciated." />
                 <label color="[white]"   font_size="23" width="996" text="Donors get extra perks, like more bases, waypoints, a killer red name and are just more cool than everyone else." />
                 <label color="[white]"   font_size="23" width="996" text="PayPal | paypal.me/barrenrealms" />
@@ -94,7 +112,7 @@
         </rect>
 
         <!-- ROLES TAB -->
-        <rect controller="TabSelectorTab" tab_key="Roles" tab_caption_key="Roles">
+        <rect controller="TabSelectorTab" tab_key="Roles" tab_caption_key="tehServerTabRoles">
             <grid pos="20,-50" rows="0" cell_width="996" cell_height="32" 
                   repeat_content="false" arrangement="vertical">
                 <label color="[white]"    font_size="23" width="996" text="Chat names have different colors based on their role. Here's what they mean:" />
@@ -109,7 +127,7 @@
         </rect>
 
         <!-- COMMANDS TAB -->
-        <rect controller="TabSelectorTab" tab_key="Commands" tab_caption_key="Commands">
+        <rect controller="TabSelectorTab" tab_key="Commands" tab_caption_key="tehServerTabCommands">
             <grid pos="20,-50" rows="0" cell_width="996" cell_height="32" 
                   repeat_content="false" arrangement="vertical">
                 <label color="[white]"    font_size="23" width="996" text="Additional commands can be found on our Discord in the 7d2d-diy-help channel or by typing /help in chat." />
@@ -133,7 +151,7 @@
         </rect>
 
         <!-- MORE COMMANDS TAB -->
-        <rect controller="TabSelectorTab" tab_key="MoreCommands" tab_caption_key="More Commands">
+        <rect controller="TabSelectorTab" tab_key="MoreCommands" tab_caption_key="tehServerTabMoreCommands">
             <grid pos="20,-50" rows="0" cell_width="996" cell_height="32" 
                   repeat_content="false" arrangement="vertical">
                 <label color="[tehGreen]" font_size="23" width="996" text="Bases" />
@@ -155,7 +173,7 @@
         </rect>
 
         <!-- SHOPS TAB -->
-        <rect controller="TabSelectorTab" tab_key="Shops" tab_caption_key="Shops">
+        <rect controller="TabSelectorTab" tab_key="Shops" tab_caption_key="tehServerTabShops">
             <grid pos="20,-50" rows="0" cell_width="996" cell_height="32" 
                   repeat_content="false" arrangement="vertical">
                 <label color="[white]"    font_size="23" width="996" text="Players can head to the /hub to set up Vending Machines. Please review the below information first." />
