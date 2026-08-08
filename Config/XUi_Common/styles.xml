@@ -1,0 +1,12 @@
+<configs>
+	
+	<append xpath="/styles/global">
+		<style_entry name="tehGreen"         value="77,255,0,255"/>
+		<style_entry name="tehAdmin"         value="176,58,255,255"/>
+		<style_entry name="tehMod"         value="0,255,199,255"/>
+		<style_entry name="tehDonor"         value="244,66,66,255"/>
+		<style_entry name="tehNoob"         value="255,119,0,255"/>
+		<style_entry name="tehYellow"         value="221,250,62,255"/>
+	</append>
+
+</configs>
