@@ -19,7 +19,7 @@
 				<panel name="header" pos="-10,0" height="14" depth="1" disableautobackground="true" >
 					<sprite depth="1" name="backgroundMain" sprite="menu_empty3px" pos="0,0" height="43" color="[black]" type="sliced" fillcenter="true" globalopacity="true" />
 						<texture depth="6" pos="510,50" width="1087" height="100" pivot="center" texture="@https://barrenrealms.sirv.com/BR_Server/BR_EscapeHeader.png"/>
-					<label style="header.name" pos="6,-6" text="Server Rules" />
+					<label style="header.name" pos="6,-6" text="Welcome to our server." />
 				</panel>
 
 
@@ -29,10 +29,10 @@
         <boxbg backcolor="[mediumGrey]" />
         <sprite depth="1" pos="2,-2" width="996" height="39" sprite="menu_empty3px" type="sliced"
                 fillcenter="true" color="[darkGrey]" globalopacity="true" />
-        <grid name="tabButtons" pos="2,-2" depth="2" rows="1" cols="6" cell_width="166" cell_height="39"
+        <grid name="tabButtons" pos="2,-2" depth="2" rows="1" cols="5" cell_width="199" cell_height="39"
               repeat_content="true" arrangement="horizontal">
             <rect controller="TabSelectorButton">
-                <simplebutton name="tabButton" depth="2" pos="-1,0" width="164" height="39" font_size="20"
+                <simplebutton name="tabButton" depth="2" pos="-1,0" width="197" height="39" font_size="20"
                               bordercolor="[transparent]" defaultcolor="[darkGrey]" selectedsprite="menu_empty"
                               selectedcolor="[mediumGrey]" foregroundlayer="false" caption="{tab_name_localized}"
                               snap="false" gamepad_selectable="false" />
@@ -40,6 +40,8 @@
         </grid>
     </rect>
     <rect name="tabsContents" depth="8" pos="0,-43" height="661">
+        <sprite depth="0" pos="0,0" width="996" height="661" sprite="menu_empty3px" type="sliced"
+                fillcenter="true" color="[darkGrey]" globalopacity="true" />
 
         <!-- RULES TAB -->
         <rect controller="TabSelectorTab" tab_key="Rules" tab_caption_key="tehServerTabRules">
@@ -65,7 +67,7 @@
                      texture="@https://barrenrealms.sirv.com/BR_Server/BR_DiscordQR.png"/>
             <grid pos="20,-50" rows="0" cell_width="996" cell_height="32"
                   repeat_content="false" arrangement="vertical">
-                <label color="[white]"   font_size="23" width="996" text="Live Map | 67.170.104.43:8080/legacymap/index.html" />
+                <label color="[white]"   font_size="23" width="996" text="Live Map | barrenrealms.duckdns.org/legacymap/index.html" />
                 <label color="[tehGreen]" font_size="23" width="996" text="Social" />
                 <label color="[white]"   font_size="23" width="996" text="Discord | discord.com/invite/mKd4YHY" />
                 <label color="[white]"   font_size="23" width="996" text="If you're having troubles, post in the #HELP channel. Please do not DM staff." />
@@ -77,21 +79,6 @@
                 <label color="[white]"   font_size="23" width="996" text="PayPal | paypal.me/barrenrealms" />
                 <rect height="10" />
                 <label color="[tehGreen]" font_size="23" width="996" text="THANK YOU!" />
-            </grid>
-        </rect>
-
-        <!-- ROLES TAB -->
-        <rect controller="TabSelectorTab" tab_key="Roles" tab_caption_key="tehServerTabRoles">
-            <grid pos="20,-50" rows="0" cell_width="996" cell_height="32" 
-                  repeat_content="false" arrangement="vertical">
-                <label color="[white]"    font_size="23" width="996" text="Chat names have different colors based on their role. Here's what they mean:" />
-                <rect height="10" />
-                <label color="[tehGreen]" font_size="23" width="996" text="Teh Boss." />
-                <label color="[tehAdmin]" font_size="23" width="996" text="Admin | Can help with most problems." />
-                <label color="[tehMod]"   font_size="23" width="996" text="Mod | Can assist with basic issues." />
-                <label color="[tehDonor]" font_size="23" width="996" text="Donor | Gets extra goodies for helping keep the lights on." />
-                <label color="[white]"    font_size="23" width="996" text="Pleb | Players just doing their thing." />
-                <label color="[tehNoob]"  font_size="23" width="996" text="Noob/Prisoner | Might be clueless, might be naughty. Either way you be warned." />
             </grid>
         </rect>
 
