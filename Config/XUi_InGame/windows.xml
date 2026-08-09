@@ -63,22 +63,27 @@
 
         <!-- INFO TAB -->
         <rect controller="TabSelectorTab" tab_key="Info" tab_caption_key="tehServerTabInfo">
-            <texture depth="6" pos="195,-275" width="180" height="180" pivot="center"
+            <texture depth="6" pos="110,-300" width="180" height="180" pivot="center"
                      texture="@https://barrenrealms.sirv.com/BR_Server/BR_DiscordQR.png"/>
             <grid pos="20,-50" rows="0" cell_width="996" cell_height="32"
                   repeat_content="false" arrangement="vertical">
                 <label color="[white]"   font_size="23" width="996" text="Live Map | barrenrealms.duckdns.org/legacymap/index.html" />
+				<rect height="10" />
                 <label color="[tehGreen]" font_size="23" width="996" text="Social" />
                 <label color="[white]"   font_size="23" width="996" text="Discord | discord.com/invite/mKd4YHY" />
                 <label color="[white]"   font_size="23" width="996" text="If you're having troubles, post in the #HELP channel. Please do not DM staff." />
                 <rect height="10" />
-                <rect height="10" />
+				<rect height="10" />
+				<rect height="10" />
+				<rect height="10" />
+				<rect height="10" />
+				<rect height="10" />
                 <label color="[tehGreen]" font_size="23" width="996" text="Donations" />
                 <label color="[white]"   font_size="23" width="996" text="Donations go to the server. While there is no set amount or recurring payments, your generosity is greatly appreciated." />
                 <label color="[white]"   font_size="23" width="996" text="Donors get extra perks, like more bases, waypoints, a killer red name and are just more cool than everyone else." />
                 <label color="[white]"   font_size="23" width="996" text="PayPal | paypal.me/barrenrealms" />
                 <rect height="10" />
-                <label color="[tehGreen]" font_size="23" width="996" text="THANK YOU!" />
+                <label color="[tehGreen]" font_size="23" width="996" text="Thank you!" />
             </grid>
         </rect>
 
