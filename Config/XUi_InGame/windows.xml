@@ -5,6 +5,9 @@
 
 <!-- Server Join Screen  -->
 
+	<remove xpath="/windows/window[@name='serverjoinrulesdialog']/rect[@name='content']/boxbg" />
+	<remove xpath="/windows/window[@name='serverjoinrulesdialog']/rect[@name='content']/label[@name='labelConfirmationText']" />
+
 	<append xpath="/windows/window[@name='serverjoinrulesdialog']/rect[@name='content']">
 		<sprite depth="11" size="900,500" sprite="menu_empty" color="0,0,0,255" pos="0,0" />
 		<texture name="ItemBackground" depth="10" size="900,500" texture="@https://barrenrealms.sirv.com/BR_Server/BR_7dtd_welcome.png" material="Materials/Transparent Colored" color="255,255,255,255" globalopacitymod="0" pos="0,0" />
